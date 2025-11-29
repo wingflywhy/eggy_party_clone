@@ -1,0 +1,5 @@
+{
+  "name": "Eggy Party Clone",
+  "description": "A 3D physics platformer where you control a rolling ball through obstacles to reach the finish line.",
+  "requestFramePermissions": []
+}
